@@ -52,6 +52,16 @@ Zero-Noise Extrapolation artificially amplifies hardware noise by scaling noise 
 
 ---
 
+## ⚡ Quantum Circuit Diagrams
+
+### 4-Qubit GHZ Entanglement Circuit
+![4-Qubit GHZ Circuit](ghz_circuit.png)
+
+### 2-Qubit Grover's Search Circuit
+![2-Qubit Grover Circuit](grover_circuit.png)
+
+---
+
 ## 📁 Repository Structure
 
 ```text
@@ -61,6 +71,9 @@ quantum-benchmarker/
 ├── simulator.py              # Qiskit Aer NoiseModel builder & Richardson ZNE fitting math
 ├── benchmark.py              # GHZ and Grover circuit generators & benchmark sweep engine
 ├── main.py                   # CLI driver, formatted ASCII tables, and Matplotlib chart saver
+├── ghz_circuit.png           # 4-Qubit GHZ state preparation diagram
+├── grover_circuit.png        # 2-Qubit Grover search diagram
+├── benchmark_results.png     # Unmitigated vs ZNE Mitigated fidelity double-bar chart
 ├── requirements.txt          # Pinned dependency specification
 ├── tests/
 │   └── test_benchmarker.py   # Unit test suite verifying circuits, noise channels, and ZNE math
